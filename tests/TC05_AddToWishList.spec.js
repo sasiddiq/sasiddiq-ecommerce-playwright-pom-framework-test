@@ -4,7 +4,7 @@ const { LoginPage } = require('../pages/LoginPage');
 const { CategoryPage } = require('../pages/CategoryPage');
 const { ProductPage } = require('../pages/ProductPage');
 
-test('TC05_AddToWishList', async ({ page }) => {
+test(' @regression TC05_AddToWishList', async ({ page }) => {
   const home = new HomePage(page);
   const login = new LoginPage(page);
   const category = new CategoryPage(page);

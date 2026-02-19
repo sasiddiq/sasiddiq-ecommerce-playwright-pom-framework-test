@@ -5,7 +5,7 @@ const { ProductPage } = require('../pages/ProductPage');
 const { CheckoutPage } = require('../pages/CheckoutPage');
 const { LoginPage } = require('../pages/LoginPage');
 
-test('TC04_CompletePurchase', async ({ page }) => {
+test('@sanity  @regression TC04_CompletePurchase', async ({ page }) => {
   const home = new HomePage(page);
   const category = new CategoryPage(page);
   const product = new ProductPage(page);

@@ -3,7 +3,7 @@ const { HomePage } = require('../pages/HomePage');
 const { CategoryPage } = require('../pages/CategoryPage');
 const { ProductPage } = require('../pages/ProductPage');
 
-test('TC03_AddToCart', async ({ page }) => {
+test('@sanity  @regression TC03_AddToCart', async ({ page }) => {
   const home = new HomePage(page);
   const category = new CategoryPage(page);
   const product = new ProductPage(page);

@@ -3,7 +3,7 @@ const { HomePage } = require('../pages/HomePage');
 const { LoginPage } = require('../pages/LoginPage');
 const { AffiliatePage } = require('../pages/AffiliatePage');
 
-test('TC06_AddAffiliate', async ({ page }) => {
+test(' @regression TC06_AddAffiliate', async ({ page }) => {
   const home = new HomePage(page);
   const login = new LoginPage(page);
   const affiliate = new AffiliatePage(page);
